@@ -1,46 +1,83 @@
-# Hi, I'm sup4nova aka Anaïs 👋
+<p align="center"><img src="assets/banner.svg" width="100%" alt="sup4nova"></p>
 
-I started out helping users solve problems directly, which taught me something I still carry into every project. I build end-to-end : backend, frontend, deployment and I'm always chasing what lies beyond the familiar.
+<!-- ABOUT -->
+<p align="center"><img src="assets/header-about.svg" width="100%" alt="about_me.exe"></p>
 
-🎧 Music is the thread behind most of what I create
-🌍 Based in France - FR / ENG
+<p align="center">
+code meets sound ₍ᵔ•⩊•ᵔ₎<br>
+ml ⋆ backends ⋆ live coding ⋆ security
+</p>
 
----
+<!-- TECH -->
+<p align="center"><img src="assets/header-tech.svg" width="100%" alt="tech_stack.exe"></p>
 
-### 🛠️ Tech
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-1b94e6?style=flat-square&logo=python&logoColor=white">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-1b94e6?style=flat-square&logo=typescript&logoColor=white">
+  <img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-1b94e6?style=flat-square&logo=vuedotjs&logoColor=white">
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-1b94e6?style=flat-square&logo=fastapi&logoColor=white">
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-1b94e6?style=flat-square&logo=nodedotjs&logoColor=white"><br>
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-2a9d3a?style=flat-square&logo=pytorch&logoColor=white">
+  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-2a9d3a?style=flat-square&logo=scikitlearn&logoColor=white">
+  <img alt="Strudel" src="https://img.shields.io/badge/Strudel-2a9d3a?style=flat-square">
+  <img alt="Godot" src="https://img.shields.io/badge/Godot-2a9d3a?style=flat-square&logo=godotengine&logoColor=white"><br>
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-0a3f80?style=flat-square&logo=docker&logoColor=white">
+  <img alt="Nginx" src="https://img.shields.io/badge/Nginx-0a3f80?style=flat-square&logo=nginx&logoColor=white">
+  <img alt="Caddy" src="https://img.shields.io/badge/Caddy-0a3f80?style=flat-square&logo=caddy&logoColor=white">
+  <img alt="Git" src="https://img.shields.io/badge/Git-0a3f80?style=flat-square&logo=git&logoColor=white">
+  <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-0a3f80?style=flat-square&logo=powershell&logoColor=white"><br>
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-d9553d?style=flat-square&logo=githubactions&logoColor=white">
+</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
----
+<h3 align="center">⋆ sound &amp; music ⋆</h3>
 
-### 🚀 What I'm building
+| project | what it does |
+|---|---|
+| **[Synorva](https://github.com/sup4nova/Synorva)** | image to music, driven by valence/arousal (opencv, fastapi, vue 3) |
+| **[OsuBeatmapGenerator](https://github.com/sup4nova/OsuBeatmapGenerator)** | song to osu! beatmap with a pytorch crnn |
+| **[RandomSpotify](https://github.com/sup4nova/RandomSpotify)** | real-time multiplayer spotify game (websockets, oauth pkce) |
+| **[live-coding-notes](https://github.com/sup4nova/live-coding-notes)** | strudel live coding notes |
 
-**[Synorva](https://github.com/sup4nova/Synorva)** - A multimodal AI that reads the emotion of an image and generates a matching audio track (valence/arousal model, OpenCV, FastAPI + Vue 3).
+<h3 align="center">⋆ everything else ⋆</h3>
 
-**[JobScraper](https://github.com/sup4nova/JobScraper)** - A full-stack job-discovery app: a FastAPI backend orchestrating resilient scrapers, a Discord bot, and a Tinder-style Vue swipe UI, with AI-assisted CV generation.
+| project | what it does |
+|---|---|
+| **[Brume](https://github.com/sup4nova/Brume)** | contemplative hiking game (godot) |
+| **[JobScraper](https://github.com/sup4nova/JobScraper)** | job scraper with a discord bot and a swipe ui |
+| **[JavaCryptoTool](https://github.com/sup4nova/JavaCryptoTool)** | aes encrypt/decrypt web tool (java servlet) |
 
-**[sup4nova.com](https://sup4nova.com)** - My self-built Vue 3 portfolio, hosted on OVH.
+<!-- CYBER & CI -->
+<p align="center"><img src="assets/header-cyber.svg" width="100%" alt="cyber_n_ci.exe"></p>
 
-**[JavaCryptoTool](https://github.com/sup4nova/JavaCryptoTool)** - AES encryption/decryption tool with a web interface and Java servlet backend (school project).
+<p align="center">
+ctf <br>
+ci/cd : github actions ⋆ trivy ⋆ ghcr ⋆ hardened vps<br>
+</p>
 
-🚧 **In progress - [RandomSpotify](https://sup4nova.com)** - Real-time multiplayer Spotify party game (FastAPI + WebSockets, OAuth 2.0 PKCE, Vue SPA).
+<!-- BEYOND -->
+<p align="center"><img src="assets/header-beyond.svg" width="100%" alt="beyond_the_code.exe"></p>
 
----
+<p align="center">
+hiking ⋆ games ⋆ music : fl studio ⋆ cakewalk ⋆ strudel
+</p>
 
-### 🌱 Currently exploring
-Audio ML (feature extraction, embeddings), generative music, and applied LLM workflows.
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
-### ✨ Beyond the code
-🥾 Hiking & solo travel · 🔐 CTFs, cyber conferences & bug-bounty · 🎮 Music lover & gamer
+<!-- MUSIC -->
+<p align="center"><img src="assets/player.svg" width="100%" alt="now playing"></p>
 
-### 📫 Reach me
-[Portfolio](https://sup4nova.com) · [LinkedIn](https://www.linkedin.com/in/ana%C3%AFs-b-281a272a0/) · contact@sup4nova.com
+<!-- Quand ta page SoundCloud existe, décommente et remplace l'URL :
+<p align="center">
+  <a href="https://soundcloud.com/TON_PSEUDO"><img src="assets/btn-soundcloud.svg" width="190" alt="soundcloud"></a>
+</p>
+-->
+
+<!-- REACH -->
+<p align="center"><img src="assets/header-reach.svg" width="100%" alt="reach_me.exe"></p>
+
+<p align="center">
+  <a href="mailto:contact@sup4nova.com"><img src="assets/btn-mail.svg" width="190" alt="mail"></a>
+  <a href="https://www.linkedin.com/in/ana%C3%AFs-b-281a272a0/"><img src="assets/btn-linkedin.svg" width="190" alt="linkedin"></a>
+  <a href="https://sup4nova.com"><img src="assets/btn-portfolio.svg" width="190" alt="portfolio"></a>
+</p>

@@ -1,0 +1,30 @@
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- editeurs ---
+.vscode/
+.idea/
+*.code-workspace
+
+# --- python (make_panels.py) ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- secrets ---
+.env
+.env.*
+*.pem
+*.key
+
+# --- sorties temporaires ---
+dist/
+*.log
+*.tmp
+
+# --- sauvegardes perso ---
+README.long.md
+*.bak
