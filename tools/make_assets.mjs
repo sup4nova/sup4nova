@@ -18,7 +18,8 @@ const BK = '#0e0b10'
 const PP = '#f3ecdd'
 
 // ------------------------------------------------------------------ TEXTES
-const TAGLINE = ['CYBERSECURITY', 'DEV']
+// bandeau noir sous le titre ; laisse vide pour ne pas l'afficher
+const TAGLINE = []
 const HEADERS = {
   'h-about': { text: 'About me', bg: YL },
   'h-stack': { text: 'Stack', bg: PK },
@@ -55,7 +56,7 @@ const star = (cx, cy, r, fill, rot = 0) => {
 
 function banner() {
   const W = 800
-  const H = 236
+  const H = TAGLINE.length ? 236 : 186
   const size = 118
   const base = 132
   const sup = 'SUP'
@@ -108,14 +109,16 @@ function banner() {
     star(22, 22, 11, YL, 8) +
     star(778, 22, 9, BK, -10) +
     title +
-    `<g transform="rotate(-1.2 400 185)">` +
-    `<rect x="-20" y="164" width="${W + 40}" height="42" fill="${BK}"/>` +
-    `<rect x="-20" y="164" width="${W + 40}" height="3" fill="${YL}"/>` +
-    `<rect x="-20" y="203" width="${W + 40}" height="3" fill="${YL}"/>` +
-    strip +
-    `</g>` +
+    (TAGLINE.length
+      ? `<g transform="rotate(-1.2 400 185)">` +
+        `<rect x="-20" y="164" width="${W + 40}" height="42" fill="${BK}"/>` +
+        `<rect x="-20" y="164" width="${W + 40}" height="3" fill="${YL}"/>` +
+        `<rect x="-20" y="203" width="${W + 40}" height="3" fill="${YL}"/>` +
+        strip +
+        `</g>`
+      : '') +
     `<g fill="${BK}">${lace}</g>`
-  return svg(W, H, body, 'sup4nova: cybersecurity and dev')
+  return svg(W, H, body, 'sup4nova')
 }
 
 // en-tête de section : étiquette collée de travers + trait rose
