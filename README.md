@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/punk-banner.svg" width="100%" alt="sup4nova: cybersecurity, dev, sound. Rennes, France"></p>
+<p align="center"><img src="assets/punk-banner.svg" width="100%" alt="sup4nova: cybersecurity and dev"></p>
 
 <p align="center"><img src="assets/h-about.svg" width="100%" alt="About me"></p>
 

@@ -18,7 +18,7 @@ const BK = '#0e0b10'
 const PP = '#f3ecdd'
 
 // ------------------------------------------------------------------ TEXTES
-const TAGLINE = ['CYBERSECURITY', 'DEV', 'SOUND', 'RENNES, FR']
+const TAGLINE = ['CYBERSECURITY', 'DEV']
 const HEADERS = {
   'h-about': { text: 'About me', bg: YL },
   'h-stack': { text: 'Stack', bg: PK },
@@ -115,7 +115,7 @@ function banner() {
     strip +
     `</g>` +
     `<g fill="${BK}">${lace}</g>`
-  return svg(W, H, body, 'sup4nova: cybersecurity, dev, sound. Rennes, France')
+  return svg(W, H, body, 'sup4nova: cybersecurity and dev')
 }
 
 // en-tête de section : étiquette collée de travers + trait rose
