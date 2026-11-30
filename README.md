@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" width="100%" alt="sup4nova: cybersecurity, dev, sound. Rennes, France"></p>
+<p align="center"><img src="assets/punk-banner.svg" width="100%" alt="sup4nova: cybersecurity, dev, sound. Rennes, France"></p>
 
 <p align="center"><img src="assets/h-about.svg" width="100%" alt="About me"></p>
 
@@ -66,8 +66,8 @@ Write-ups (CAN bus reverse engineering) and company case studies (firewall compl
 <p align="center"><img src="assets/h-contact.svg" width="100%" alt="Contact"></p>
 
 <p align="center">
-  <a href="mailto:contact@sup4nova.com"><img src="assets/btn-mail.svg" width="170" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/ana%C3%AFs-b-281a272a0/"><img src="assets/btn-linkedin.svg" width="170" alt="LinkedIn"></a>
-  <a href="https://www.root-me.org/sup4nova?lang=fr#66c9b38addd3348d23c01b408382a527"><img src="assets/btn-rootme.svg" width="170" alt="Root-Me"></a>
-  <a href="https://sup4nova.com"><img src="assets/btn-portfolio.svg" width="170" alt="Portfolio"></a>
+  <a href="mailto:contact@sup4nova.com"><img src="assets/link-mail.svg" width="170" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/ana%C3%AFs-b-281a272a0/"><img src="assets/link-linkedin.svg" width="170" alt="LinkedIn"></a>
+  <a href="https://www.root-me.org/sup4nova?lang=fr#66c9b38addd3348d23c01b408382a527"><img src="assets/link-rootme.svg" width="170" alt="Root-Me"></a>
+  <a href="https://sup4nova.com"><img src="assets/link-portfolio.svg" width="170" alt="Portfolio"></a>
 </p>

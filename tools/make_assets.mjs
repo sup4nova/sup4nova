@@ -1,10 +1,3 @@
-// Génère les SVG du README dans la DA du portfolio (sup4nova.com).
-// Le texte est converti en tracés : GitHub affiche les SVG comme des images
-// et ne charge aucune police web, le rendu est donc le même partout.
-//
-//   cd tools && npm i && npm run build
-//
-// Modifie les textes ci-dessous, relance, puis commit les .svg de assets/.
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -33,10 +26,10 @@ const HEADERS = {
   'h-contact': { text: 'Contact', bg: PK },
 }
 const BUTTONS = {
-  'btn-mail': { text: 'Email', bg: YL, fg: BK, sh: PK },
-  'btn-linkedin': { text: 'LinkedIn', bg: BK, fg: YL, sh: YL },
-  'btn-portfolio': { text: 'Portfolio', bg: PK, fg: BK, sh: YL },
-  'btn-rootme': { text: 'Root-Me', bg: BK, fg: PK, sh: PK },
+  'link-mail': { text: 'Email', bg: YL, fg: BK, sh: PK },
+  'link-linkedin': { text: 'LinkedIn', bg: BK, fg: YL, sh: YL },
+  'link-portfolio': { text: 'Portfolio', bg: PK, fg: BK, sh: YL },
+  'link-rootme': { text: 'Root-Me', bg: BK, fg: PK, sh: PK },
 }
 // ------------------------------------------------------------------------
 
@@ -166,6 +159,6 @@ const write = (name, content) => {
   fs.writeFileSync(path.join(OUT, `${name}.svg`), content)
   console.log(`assets/${name}.svg  ${content.length} o`)
 }
-write('banner', banner())
+write('punk-banner', banner())
 for (const [name, h] of Object.entries(HEADERS)) write(name, header(h.text, h.bg))
 for (const [name, b] of Object.entries(BUTTONS)) write(name, button(b))
