@@ -28,3 +28,4 @@ dist/
 # --- sauvegardes perso ---
 README.long.md
 *.bak
+tools/node_modules/
